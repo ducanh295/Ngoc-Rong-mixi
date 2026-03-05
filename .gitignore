@@ -1,0 +1,44 @@
+# Compressed and Archived files (Too large for Git)
+*.zip
+*.rar
+*.tar.gz
+*.7z
+
+# Executables and Binaries
+*.exe
+*.apk
+*.jar
+*.dll
+*.so
+*.class
+*.assets
+*.resS
+*.resource
+
+# Logs
+*.log
+Hashirama/log/
+hs_err_pid*.log
+
+# IDE and Editor folders
+.idea/
+*.iml
+.vscode/
+
+# Build and Temp folders
+target/
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+Build/
+Builds/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Large Game Clients & Built Projects
+ClientGame/
+ModLocal_DoubleNew/
